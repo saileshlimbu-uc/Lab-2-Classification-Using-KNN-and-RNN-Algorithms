@@ -1,0 +1,55 @@
+# MSCS 634 – Lab 2: Classification Using KNN and RNN Algorithms
+
+## Overview
+This lab focuses on implementing and evaluating K-Nearest Neighbors (KNN) and Radius Neighbors (RNN) classifiers using the Wine dataset from sklearn. The goal is to understand how parameter choices affect model accuracy and performance.
+
+## Objectives
+- Load and explore the Wine dataset
+- Implement KNN with multiple k values
+- Implement RNN with different radius values
+- Evaluate accuracy
+- Visualize performance trends
+- Compare both models
+
+## Dataset
+- 178 samples
+- 13 features
+- 3 target classes
+
+## Methodology
+### Data Preparation
+- Loaded dataset using sklearn
+- Performed exploratory analysis
+- Split data into 80% training and 20% testing
+- Applied feature scaling
+
+### KNN
+- Tested k = 1, 5, 11, 15, 21
+- Recorded accuracy for each
+
+### RNN
+- Tested radius = 350, 400, 450, 500, 550, 600
+- Recorded accuracy for each
+
+### Visualization
+- Plotted accuracy vs k
+- Plotted accuracy vs radius
+
+## Key Insights
+- KNN is more stable across parameter values
+- RNN is sensitive to radius choice
+- Moderate k values perform best
+- Large radius reduces model precision
+
+## Conclusion
+KNN provided more consistent results, while RNN required careful tuning. Both methods highlight the importance of parameter selection in classification tasks.
+
+## How to Run
+1. Install dependencies:
+   pip install numpy pandas matplotlib scikit-learn
+
+2. Run Jupyter Notebook:
+   jupyter notebook
+
+## Author
+Your Name
